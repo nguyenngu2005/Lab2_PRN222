@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProductManagementRazorPages")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7db64af2b0207c74e9e350a4805d16e2ebce4e36")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProductManagementRazorPages")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProductManagementRazorPages")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

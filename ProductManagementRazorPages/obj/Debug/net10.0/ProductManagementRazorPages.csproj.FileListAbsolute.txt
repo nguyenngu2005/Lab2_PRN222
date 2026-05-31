@@ -493,3 +493,4 @@ E:\Coding IDE\Back-end\Microsoft Visual Studio\Lab2\ProductManagementASPNETCoreR
 E:\Coding IDE\Back-end\Microsoft Visual Studio\Lab2\ProductManagementASPNETCoreRazorPages\ProductManagementRazorPages\obj\Debug\net10.0\compressed\0xzw0f2lzc-{0}-moo18pgmlo-moo18pgmlo.gz
 E:\Coding IDE\Back-end\Microsoft Visual Studio\Lab2\ProductManagementASPNETCoreRazorPages\ProductManagementRazorPages\obj\Debug\net10.0\compressed\g9mnqgc8vo-{0}-5uz2mx4zli-5uz2mx4zli.gz
 E:\Coding IDE\Back-end\Microsoft Visual Studio\Lab2\ProductManagementASPNETCoreRazorPages\ProductManagementRazorPages\obj\Debug\net10.0\compressed\yizeej9ksw-{0}-q8n3h3gjc5-q8n3h3gjc5.gz
+E:\Coding IDE\Back-end\Microsoft Visual Studio\Lab2\ProductManagementASPNETCoreRazorPages\ProductManagementRazorPages\obj\Debug\net10.0\ProductManagementRazorPages.sourcelink.json
